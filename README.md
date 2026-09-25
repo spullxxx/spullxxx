@@ -1,30 +1,33 @@
 <div align="center">
-  <!-- Substitua a URL abaixo pela imagem que você quiser usar de banner se tiver uma, ou remova esta linha se preferir sem -->
-  <img <img width="1200" height="400" alt="o" src="https://github.com/user-attachments/assets/14958797-8ffd-4fc4-9d42-cb3cf08eceb4" />
+  <img width="1200" alt="Carlos Daniel" src="https://github.com/user-attachments/assets/14958797-8ffd-4fc4-9d42-cb3cf08eceb4" />
+</div>
 
-  <h2> E aí! Eu sou o Carlos Daniel</h2>
-  <p>Entusiasta de Tecnologia | Desenvolvedor Autodidata | Hardware & Automações</p>
+## Carlos Daniel
 
-  
+**Dev autônomo · IA & Automação** · Goiânia, GO
 
-Tenho **19 anos** e comecei a programar quando tinha **16**. Desde o início fui aprendendo tudo por conta própria, pesquisando, assistindo vídeos, lendo documentação e, principalmente, quebrando a cabeça até fazer as coisas funcionarem. Acho que foi assim que descobri que programação era realmente o que eu queria.
+Eu construo sistemas e ferramentas com Inteligência Artificial.
 
-Uma das áreas que mais me chama atenção é a **Inteligência Artificial**. Gosto de entender como ela funciona por trás dos panos e pensar em formas de usá-la para criar ferramentas, automatizar tarefas e transformar ideias em projetos reais.
+Meu contato com a tecnologia começou em **2024**. Comecei curioso, desmontando ferramentas para entender como funcionavam, e não parei mais. Desde então venho estudando desenvolvimento de sistemas, IA e automação, e já entreguei **mais de 30 projetos** entre sites, sistemas e automações.
 
-Também curto bastante desenvolver interfaces, criar **front-ends**, montar **workflows** e fazer automações que economizam tempo e deixam tudo mais organizado. Sempre que tenho uma ideia, gosto de tentar transformá-la em algo que realmente funcione.
+### Projetos em destaque
 
-Além disso, sou apaixonado por computadores e hardware. Gosto de aprender sobre peças, desempenho, otimização e tudo o que envolve esse mundo. Para mim, tecnologia sempre foi muito mais do que um hobby.
+| Projeto | O que é |
+| --- | --- |
+| [**ARMAGEDOM**](https://github.com/spullxxx/armagedom) | Sistema de agentes de IA local com RAG, memória, failover entre modelos e gate de aprovação. |
+| [**ODAN**](https://github.com/spullxxx/odan) | Controle virtual para jogos de PC a partir de teclado e mouse, com réplica 3D em DirectX. |
+| [**Portfólio**](https://github.com/spullxxx/portfolio) | Meu site pessoal em Next.js, com animações em GSAP e versão PT/EN. |
 
-Ainda tenho muito para aprender, mas estou sempre estudando, construindo novos projetos e tentando evoluir um pouco todos os dias. 🚀
+### O que eu construo
 
----
+- **Sistemas com IA**: assistentes e agentes que consultam dados e executam tarefas.
+- **Automação**: fluxos que eliminam trabalho repetitivo e conectam serviços.
+- **Desenvolvimento web**: sites rápidos e bem apresentados, feitos para vender.
 
-### 🛠️ Interesses & Ferramentas
-* **🤖 Inteligência Artificial:** Integração de APIs de LLMs, Engenharia de Prompt e Automações Inteligentes.
-* **🌐 Web Dev:** Criação de interfaces responsivas, dinâmicas e workflows integrados.
-* **⚙️ Automação:** Scripts voltados para produtividade e otimização de processos do dia a dia.
-* **🖥️ Hardware:** Arquitetura de computadores, análise de componentes e performance.
+### Stack
 
----
+`Python` `C# (.NET)` `TypeScript` `JavaScript` `Next.js` `React` `Tailwind` `Ollama` `ChromaDB` `SQLite` `RAG` `APIs de LLMs`
 
+### Contato
 
+[LinkedIn](https://www.linkedin.com/in/carlos-daniel-18787b362/) · [Instagram](https://www.instagram.com/carlaoodan/) · [WhatsApp](https://wa.me/5562995252344) · carlosdanielbarbosareis7c@gmail.com
