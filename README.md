@@ -19,7 +19,7 @@ Meu contato com a tecnologia começou em **2024**. Comecei curioso, desmontando 
 | [**ARMAGEDOM**](https://github.com/spullxxx/armagedom) | Sistema de agentes de IA local com RAG, memória, failover entre modelos e gate de aprovação. |
 | [**ODAN**](https://github.com/spullxxx/odan) | Controle virtual para jogos de PC a partir de teclado e mouse, com réplica 3D em DirectX. |
 | [**Portfólio**](https://github.com/spullxxx/portfolio) | Meu site pessoal em Next.js, com animações em GSAP e versão PT/EN. |
-| **Apolify CRM** *(em desenvolvimento)* | CRM para corretoras de seguros com cotação multicálculo e integrações com seguradoras. |
+| [**Apolify CRM**](https://github.com/spullxxx/apolify-crm) *(em desenvolvimento)* | CRM para corretoras de seguros com cotação multicálculo e integrações com seguradoras. |
 | **Equatorial / Sendix Radar** *(em desenvolvimento)* | Radar de monitoramento e telemetria em tempo real integrando NOAA METAR, USGS sísmico e alertas INMET CAP v1.2. |
 
 ### O que eu construo

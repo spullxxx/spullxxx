@@ -19,7 +19,7 @@ My journey in technology started in **2024**. I began out of curiosity—taking 
 | [**ARMAGEDOM**](https://github.com/spullxxx/armagedom) | Local-first AI agent orchestration system with hybrid RAG, long-term memory, multi-model failover, and human approval gates. |
 | [**ODAN**](https://github.com/spullxxx/odan) | Virtual Xbox controller for PC games from keyboard & mouse, featuring driver-level capture and a DirectX 11 3D replica. |
 | [**Portfolio**](https://github.com/spullxxx/portfolio) | Personal website built with Next.js, GSAP animations, and PT/EN localization. |
-| **Apolify CRM** *(active development)* | Insurance brokerage CRM with multi-calculation quoting and carrier integrations. |
+| [**Apolify CRM**](https://github.com/spullxxx/apolify-crm) *(active development)* | Insurance brokerage CRM with multi-calculation quoting and carrier integrations. |
 | **Equatorial / Sendix Radar** *(active development)* | Real-time monitoring and telemetry radar integrating NOAA METAR, USGS seismic feeds, and INMET CAP v1.2 alerts. |
 
 ### What I Build
